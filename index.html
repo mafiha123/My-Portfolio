@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">My <span style="color: orangered;">Portfolio</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            <h1>Hello, I'm <span class="name">Mafiha</span></h1>
+            <p>3rd-year BICT Undergraduate | Frontend & UI/UX Developer </p>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+        <div class="home-image">
+            <img src="my.jpg" alt="Profile Picture">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2><span style="color: orangered;">About</span> Me</h2>
+        <p>
+            A passionate 3rd-year BICT undergraduate specializing in Software Engineering, with a strong interest in frontend development and UI/UX design. 
+            Skilled in JavaScript, React.js, HTML, and CSS, I am eager to build clean, responsive, and user-friendly web applications while continuously 
+            enhancing my technical skills and design expertise.
+        </p>
+    </section>
+
+    
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+    <h2>My <span style="color: orangered;">Skills</span></h2>
+    <div class="skills-container">
+
+        
+        <div class="skill">
+    <i class="fab fa-html5 html-icon"></i>
+    <h3>HTML</h3>
+    <div class="skill-bar"><span data-width="90%" data-color="#E44D26"></span></div>
+</div>
+
+<div class="skill">
+    <i class="fab fa-css3-alt css-icon"></i>
+    <h3>CSS</h3>
+    <div class="skill-bar"><span data-width="85%" data-color="#264DE4"></span></div>
+</div>
+
+<div class="skill">
+    <i class="fab fa-js js-icon"></i>
+    <h3>JavaScript</h3>
+    <div class="skill-bar"><span data-width="80%" data-color="#F0DB4F"></span></div>
+</div>
+
+<div class="skill">
+    <i class="fab fa-react react-icon"></i>
+    <h3>React.js</h3>
+    <div class="skill-bar"><span data-width="75%" data-color="#61DBFB"></span></div>
+</div>
+
+<!-- Backend / Database -->
+<div class="skill">
+    <i class="fab fa-java java-icon"></i>
+    <h3>Java</h3>
+    <div class="skill-bar"><span data-width="70%" data-color="#f89820"></span></div>
+</div>
+
+<div class="skill">
+    <i class="fab fa-php php-icon"></i>
+    <h3>PHP</h3>
+    <div class="skill-bar"><span data-width="65%" data-color="#8892be"></span></div>
+</div>
+
+<div class="skill">
+    <i class="fas fa-database mongo-icon"></i>
+    <h3>MongoDB</h3>
+    <div class="skill-bar"><span data-width="70%" data-color="#47A248"></span></div>
+</div>
+
+<div class="skill">
+    <i class="fas fa-database mysql-icon"></i>
+    <h3>MySQL</h3>
+    <div class="skill-bar"><span data-width="75%" data-color="#00758F"></span></div>
+</div>
+
+
+    </div>
+</section>
+
+
+     <!-- Projects Section -->
+     <section id="projects">
+          <h2><center>My <span style="color: orangered;">Projects</span></center></h2>
+        <div class="projects-container">
+        <div class="project-card">
+         <img src="foodrecipe.png" alt="Project 1">
+          <h3>Food Recipe Explorer</h3>
+           <p>A responsive web app to search and view recipes.</p>
+                <a href="https://mafiha123.github.io/food-recipe-explorer/" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project-card">
+      <img src="sticky.png" alt="Project 2">
+      <h3>sticky Notes App</h3>
+      <p>A web app to create, edit, and delete sticky notes online.</p>
+      <a href="https://mafiha123.github.io/Sticky-Notes-App/" target="_blank">View on GitHub</a>
+    </div>
+
+    <!-- Add more projects here -->
+     <div class="project-card">
+      <img src="travel.png" alt="Travel Website">
+      <h3>Travel Website</h3>
+      <p>A responsive travel website showcasing destinations and booking options.</p>
+      <a href="https://mafiha123.github.io/Travel-website/" target="_blank">View on GitHub</a>
+    </div>
+
+    <!-- To-Do List -->
+    <div class="project-card">
+      <img src="To-Do list.png" alt="To-Do List App">
+      <h3>To-Do List</h3>
+      <p>A task management web app to track your daily tasks efficiently.</p>
+      <a href="https://mafiha123.github.io/TO-Do-List-App/" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2><span style="color: orangered;">Contact</span> Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mafiha. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
